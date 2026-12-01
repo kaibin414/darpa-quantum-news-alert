@@ -6,6 +6,13 @@
     "sent_to_discord": false,
     "title": "AI Forge: Accelerating AI breakthroughs for national security"
   },
+  "https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality": {
+    "checked_at": "2026-12-01T13:40:02.241877+00:00",
+    "date": "Mon, 30 Nov 2026 14:52:12 +0000",
+    "matched_keywords": [],
+    "sent_to_discord": false,
+    "title": "Autonomous soaring flight: from theory to reality"
+  },
   "https://www.darpa.mil/news/2026/autonomous-vehicles-deliver": {
     "checked_at": "2026-10-28T06:30:58.853409+00:00",
     "date": "Thu, 22 Oct 2026 21:27:13 +0000",
@@ -33,6 +40,15 @@
     "matched_keywords": [],
     "sent_to_discord": false,
     "title": "CIDAR challenge pushes the limits of passive ranging"
+  },
+  "https://www.darpa.mil/news/2026/darpa-awards-teams-mxo-pitch-day": {
+    "checked_at": "2026-12-01T13:40:01.223589+00:00",
+    "date": "Wed, 25 Nov 2026 19:33:22 +0000",
+    "matched_keywords": [
+      "quantum"
+    ],
+    "sent_to_discord": true,
+    "title": "DARPA awards $8 million to 16 teams for MXO Pitch Day"
   },
   "https://www.darpa.mil/news/2026/darpa-celebrates-20-years-young-faculty-awards": {
     "checked_at": "2026-06-12T11:54:41.729510+00:00",
