@@ -122,6 +122,13 @@
     "sent_to_discord": true,
     "title": "Four more teams enter Quantum Benchmarking Initiativeâs final stage"
   },
+  "https://www.darpa.mil/news/2026/ipto": {
+    "checked_at": "2026-12-05T08:41:54.064548+00:00",
+    "date": "Thu, 03 Dec 2026 21:18:23 +0000",
+    "matched_keywords": [],
+    "sent_to_discord": false,
+    "title": "DARPA-developed cyber planning tech transitions to U.S. Cyber Command"
+  },
   "https://www.darpa.mil/news/2026/its-about-time": {
     "checked_at": "2026-08-06T05:21:09.298396+00:00",
     "date": "Wed, 05 Aug 2026 19:48:55 +0000",
