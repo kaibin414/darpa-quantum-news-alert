@@ -147,6 +147,13 @@
     "sent_to_discord": true,
     "title": "Itâs about time for quantum manufacturing"
   },
+  "https://www.darpa.mil/news/2026/lift-challenge-2-prizes": {
+    "checked_at": "2026-12-18T07:38:02.877152+00:00",
+    "date": "Wed, 16 Dec 2026 19:08:24 +0000",
+    "matched_keywords": [],
+    "sent_to_discord": false,
+    "title": "DARPA Lift Challenge doubles the stakes"
+  },
   "https://www.darpa.mil/news/2026/lift-challenge-awards": {
     "checked_at": "2026-08-12T04:00:28.567016+00:00",
     "date": "Sun, 09 Aug 2026 18:16:23 +0000",
